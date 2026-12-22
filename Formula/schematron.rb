@@ -1,8 +1,7 @@
 class Schematron < Formula
   desc "Validate XML against Schematron schemas and generate fake documents"
   homepage "https://schematron-rust.github.io"
-  url "https://github.com/schematron-rust/schematron-rust/archive/refs/tags/v0.22.0.tar.gz"
-  sha256 "3cf7cf20cc5b8cbee8bb29b33068df2256266161adacd9d1cbb190decd46525d"
+  version "0.22.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -12,12 +11,31 @@ class Schematron < Formula
     "OGL-UK-3.0",
     "CC-BY-SA-4.0",
   ]
-  head "https://github.com/schematron-rust/schematron-rust.git", branch: "main"
 
-  depends_on "rust" => :build
+  on_macos do
+    on_arm do
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.22.0/schematron-0.22.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a079d0dd9863064b9bf7298da2e6b4e3bbc1678188d482ef73b679bd51daeb84"
+    end
+    on_intel do
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.22.0/schematron-0.22.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4e90b6a606d268f064794d741104f7a9cf49ada5aefc345a4e98040606158cdf"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.22.0/schematron-0.22.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "dbb07840268f3930d6539996b7fa766e3b0ab844f26ca369afe366f8aed5e092"
+    end
+    on_intel do
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.22.0/schematron-0.22.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "90674e3968205af6a622ebd8be9faa74d00b1a22bb551054cd6a23a7a2fb35f1"
+    end
+  end
 
   def install
-    system "cargo", "install", *std_cargo_args(path: "schematron-cli")
+    bin.install "schematron"
   end
 
   test do
