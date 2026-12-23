@@ -1,7 +1,7 @@
 class Schematron < Formula
   desc "Validate XML against Schematron schemas and generate fake documents"
   homepage "https://schematron-rust.github.io"
-  version "0.23.0"
+  version "0.24.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -14,23 +14,23 @@ class Schematron < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.23.0/schematron-0.23.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1c0b2c589d9d46383905173c51c634b29c76da156e262f849fb1c3a6c1d57155"
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.24.0/schematron-0.24.0-aarch64-apple-darwin.tar.gz"
+      sha256 "95d177ef442d192da1ba17426cd8917f34663522027f624725d01999c45e0531"
     end
     on_intel do
-      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.23.0/schematron-0.23.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7626f2020a1c8bf0f3a729d86ee7b0dcf128bcb40cf2183691a6942b11c1ebd7"
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.24.0/schematron-0.24.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ca2bda3457c13a6e7466bd49e1e7d0817ab21372045d9801b0768f0700e5a57a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.23.0/schematron-0.23.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "30d2528e388408682b73d2f623ad119bc1c450bd438c7a0735cd6253c57ca82c"
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.24.0/schematron-0.24.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "42604984d5dda6f46c8d958c015bc4d0f8c3d3d786280cba0b4309bc925364e6"
     end
     on_intel do
-      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.23.0/schematron-0.23.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e21c3151927ea0fc3f1ee10379be0e03e5bcd902faa983559505d56540bf729b"
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.24.0/schematron-0.24.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b5598936e0b4b6737af3887ced31016dc184ab5ed7cd3dac543b65dbed4e6185"
     end
   end
 
