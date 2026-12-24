@@ -12,6 +12,14 @@ class Schematron < Formula
     "CC-BY-SA-4.0",
   ]
 
+  bottle do
+    root_url "https://github.com/schematron-rust/homebrew-tap/releases/download/schematron-0.25.0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "ca8f29278f23f4a0d485ad7dbfdc09819ac63a656eb0e2634f3667892d32a93b"
+    sha256 cellar: :any_skip_relocation, big_sur:       "b89492492d6c5b793ea8dcc49bc059ad7ceeac906cfef90d69df67221a425388"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "cbb811b09f950a55da2f16db1ce10c97d04bc0ecca698229eec2ce37c85e6846"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "e18336e9c00aa669e74cdaecb81083bd0347fdd6cb323327a88ca0f1a2d01338"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.25.0/schematron-0.25.0-aarch64-apple-darwin.tar.gz"
