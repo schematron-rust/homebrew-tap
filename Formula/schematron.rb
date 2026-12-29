@@ -1,7 +1,7 @@
 class Schematron < Formula
   desc "Validate XML against Schematron schemas and generate fake documents"
   homepage "https://schematron-rust.github.io"
-  version "0.27.0"
+  version "0.28.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -13,32 +13,32 @@ class Schematron < Formula
   ]
 
   bottle do
-    root_url "https://github.com/schematron-rust/homebrew-tap/releases/download/schematron-0.27.0"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "7d9da601b1379a5127ad6d2db4a7d9868c1c9cc387b4fd79cf84f1980dd9542b"
-    sha256 cellar: :any_skip_relocation, big_sur:       "38d9a8a842036fd2688a5196582bedfc5e4f8490ec7fcba5cabfd016736a723b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "cb3d81582a2f3da0bb3590594c2d14f3fcaf475ada206a6f5468e81b4cb62573"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "369ccb21755b7b397526ae940ee3a2093aa8b3d65805273dc1c0687224004617"
+    root_url "https://github.com/schematron-rust/homebrew-tap/releases/download/schematron-0.28.0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "8510cbe6a5c4fc681b1b66803f69466a351468674ef50558aa213e2cf76e5fb1"
+    sha256 cellar: :any_skip_relocation, big_sur:       "7810ef6587adb053969b0a67760804970562957e5f70b65105a2bbd845d59c91"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "17b4be80abe718442d632a20cee5621e4866a6d4586d6a59be8ddd3b556a3016"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "501d011d4799fe3bb4c84431675ed723fa9587cec0f95b092ed3be42d93dde83"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.27.0/schematron-0.27.0-aarch64-apple-darwin.tar.gz"
-      sha256 "31b53ed7306b85d26d0febe3ec56da21e63bb43e1a6701ba4b7a3538c63fdacc"
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.28.0/schematron-0.28.0-aarch64-apple-darwin.tar.gz"
+      sha256 "df51372e239302b94fefaae893477f9f603ca400f17ce0e72db972b2ad504cfb"
     end
     on_intel do
-      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.27.0/schematron-0.27.0-x86_64-apple-darwin.tar.gz"
-      sha256 "39554ef1bdce5ac6657f2b3d94c8017570dab6c24c8780d997b3abc258a738dd"
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.28.0/schematron-0.28.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a9601f7fcb4c4fe43aca4248265e6f32581ed053f306658dba82756e9fbba34a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.27.0/schematron-0.27.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1fc9106587186ebeda9a95645f3ab5844964a226f3d93ae5d36c7e2935c5e8dc"
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.28.0/schematron-0.28.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d78e7bf244d6e8d6760743b8ff2f28e6520d120c77126c5261873faffa5dc88f"
     end
     on_intel do
-      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.27.0/schematron-0.27.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "abe83ae15ac22d154d25b8c6f8364afa4b8e8b151b6a166a90d738575f63a69e"
+      url "https://github.com/schematron-rust/schematron-rust/releases/download/v0.28.0/schematron-0.28.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d887e3461f45b8957b00183f04483619e390333a243c1f812db7ff1af136b0b4"
     end
   end
 
